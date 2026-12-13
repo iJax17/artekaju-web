@@ -1,0 +1,1175 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artekaju · Detalles hechos a mano que duran para siempre</title>
+  <meta name="description" content="Mascotas personalizadas en cerámica y yeso pintadas a mano, flores eternas en limpiapipas para regalar. Cotiza tu detalle por WhatsApp.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="theme-color" content="#F9F7F2">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;icon_names=arrow_forward,chat,check_circle,close,format_list_numbered,home,local_florist,local_shipping,location_on,menu,palette,payments,pets,potted_plant,redeem,schedule,star,storefront&amp;display=block" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        // Marca Artekaju (decorativos y textos grandes)
+        'terra': '#C86446',
+        'salvia': '#7A8B7B',
+        'mostaza': '#D9953F',
+        'crema': '#F9F7F2',
+        'whatsapp': '#17733E',
+        'on-whatsapp': '#FFFFFF',
+        'whatsapp-hover': '#125E32',
+        'wood-light': '#E9C79A',
+        'wood-dark': '#D9AE7A',
+        'wood-border': '#A9774A',
+        'terra-soft': '#F6E1D8',
+        'on-terra-soft': '#8E3F26',
+        'salvia-soft': '#E6ECE6',
+        'on-salvia-soft': '#3F4F43',
+        'ambar-soft': '#F8E9CF',
+        'on-ambar-soft': '#6A4508',
+        'light-primary': '#A9502F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8E4228',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#56675A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDE5DD',
+        'light-on-secondary-container': '#2C3A2F',
+        'light-tertiary': '#8A5A12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6F480C',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F7F2',
+        'light-on-background': '#2B2620',
+        'light-surface': '#F9F7F2',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#F9F7F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3EFE6',
+        'light-surface-container': '#EEE8DD',
+        'light-surface-container-high': '#E8E1D5',
+        'light-surface-container-highest': '#E2DACC',
+        'light-on-surface': '#2B2620',
+        'light-surface-variant': '#F7DDD6',
+        'light-on-surface-variant': '#5A4C44',
+        'light-outline': '#8C7B70',
+        'light-outline-variant': '#E2D6C8',
+        'light-inverse-surface': '#2F2A24',
+        'light-inverse-on-surface': '#F6F1E8',
+        'light-inverse-primary': '#F0A58C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Fraunces"', 'sans-serif'],
+        'hand': ['"Caveat"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'hand-lg': ['32px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'hand-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '800' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    body { -webkit-tap-highlight-color: transparent; }
+
+    /* Textura sutil de papel/lino artesanal */
+    .textura-lino {
+      background-image:
+        radial-gradient(rgba(29, 27, 22, 0.04) 1px, transparent 1px),
+        radial-gradient(rgba(29, 27, 22, 0.025) 1px, transparent 1px);
+      background-size: 24px 24px, 14px 14px;
+      background-position: 0 0, 7px 9px;
+    }
+
+    /* Transición del filtro de catálogo */
+    .catalog-card { transition: opacity 280ms ease, transform 280ms ease; }
+    .catalog-card.is-hiding { opacity: 0; transform: translateY(8px) scale(0.98); }
+    .catalog-card.is-hidden { display: none; }
+
+    /* Letrero artesanal de vista previa */
+    .letrero-cuerda { stroke: #87736D; stroke-width: 2; fill: none; }
+    .letrero-madera {
+      background: linear-gradient(180deg, #E9C79A 0%, #D9AE7A 100%);
+      border: 3px solid #A9774A;
+      box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.25), 0 10px 20px -10px rgba(29, 27, 22, 0.45);
+      transform: rotate(-2deg);
+      transition: transform 280ms ease;
+    }
+    .letrero-madera:hover { transform: rotate(1deg); }
+
+    /* Chips de selección en formulario */
+    .chip-radio input { position: absolute; opacity: 0; pointer-events: none; }
+    .chip-radio span.chip-box { transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease; }
+    .chip-radio input:checked + span.chip-box {
+      background-color: #2F2A24;
+      color: #F6F1E8;
+      border-color: #2F2A24;
+    }
+    .chip-radio input:focus-visible + span.chip-box {
+      outline: 3px solid #D9953F;
+      outline-offset: 2px;
+    }
+
+    .filtro-btn[aria-pressed="true"] {
+      background-color: #2F2A24;
+      color: #F6F1E8;
+      border-color: #2F2A24;
+    }
+
+    /* ===== Logo / sello ===== */
+    .site-header .brand-logo { width: 56px; height: 56px; transition: width 280ms cubic-bezier(.2,0,0,1), height 280ms cubic-bezier(.2,0,0,1); }
+    @media (min-width: 768px) { .site-header .brand-logo { width: 76px; height: 76px; } }
+    .site-header.is-compact .brand-logo { width: 46px; height: 46px; }
+    .site-header nav { transition: padding 280ms cubic-bezier(.2,0,0,1); }
+    .site-header.is-compact { box-shadow: 0 6px 18px -12px rgba(47,42,36,.35); }
+
+    .sello { position: relative; display: grid; place-items: center; border-radius: 9999px; background: #F9F7F2;
+             box-shadow: 0 0 0 6px rgba(249,247,242,.9), 0 18px 40px -18px rgba(47,42,36,.55); }
+    .sello-texto { position: absolute; inset: 0; animation: girar 28s linear infinite; }
+    .sello-texto text { font-family: 'Nunito', sans-serif; font-weight: 800; letter-spacing: 3.2px; fill: #A9502F; text-transform: uppercase; }
+    @keyframes girar { to { transform: rotate(360deg); } }
+
+    .catalog-card:hover { transform: translateY(-4px); box-shadow: 0 16px 32px -20px rgba(47,42,36,.45); }
+    .catalog-card.is-hiding:hover { transform: translateY(8px) scale(0.98); }
+
+    /* ===== Vistas tipo página ===== */
+    .view-enter { animation: vista-entra 360ms cubic-bezier(.2,0,0,1) both; }
+    @keyframes vista-entra { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    .nav-link[aria-current="page"] { color: #A9502F; }
+    @media (min-width: 768px) {
+      .nav-link[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; text-decoration-color: #D9953F; }
+    }
+    #menu-movil .nav-link[aria-current="page"] { color: #A9502F; }
+    [tabindex="-1"]:focus { outline: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .catalog-card, .letrero-madera, .chip-radio span.chip-box { transition: none; }
+      .sello-texto { animation: none; }
+      .view-enter { animation: none; }
+      .site-header .brand-logo, .site-header nav { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased textura-lino">
+
+  <!-- ================= HEADER ================= -->
+  <header id="site-header" class="site-header sticky top-0 z-40 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant/70">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between gap-gutter-md px-page-margin py-gutter-sm md:py-gutter-md" aria-label="Navegación principal">
+      <a href="#inicio" class="flex items-center gap-gutter-sm md:gap-gutter-md min-w-0 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mostaza pr-gutter-sm">
+        <img src="logo.webp" width="512" height="512" alt="Logo Artekaju: vasija de terracota con flores, un gatito y un perrito" class="brand-logo shrink-0 rounded-full object-contain" fetchpriority="high" decoding="async">
+        <span class="flex flex-col leading-none min-w-0">
+          <span class="font-title text-[22px] md:text-[28px] leading-none font-bold text-light-on-surface tracking-tight">Artekaju</span>
+          <span class="font-hand text-[17px] md:text-[20px] leading-tight text-light-primary truncate">taller hecho a mano</span>
+        </span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-gutter-xl">
+        <li><a href="#inicio" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Inicio</a></li>
+        <li><a href="#catalogo" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Catálogo</a></li>
+        <li><a href="#proceso" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Cómo pedir</a></li>
+        <li><a href="#configurador" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Arma tu detalle</a></li>
+      </ul>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+      <button type="button" id="menu-btn" class="md:hidden grid place-items-center w-11 h-11 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true" id="menu-icon">menu</span>
+      </button>
+      </div>
+    </nav>
+    <div id="menu-movil" class="md:hidden border-t border-light-outline-variant/70 bg-light-surface" hidden>
+      <ul class="max-w-6xl mx-auto px-page-margin py-gutter-sm flex flex-col">
+        <li><a href="#inicio" class="nav-link flex items-center gap-gutter-sm py-[14px] font-label text-label-lg text-light-on-surface border-b border-light-outline-variant/50"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>Inicio</a></li>
+        <li><a href="#catalogo" class="nav-link flex items-center gap-gutter-sm py-[14px] font-label text-label-lg text-light-on-surface border-b border-light-outline-variant/50"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>Catálogo</a></li>
+        <li><a href="#proceso" class="nav-link flex items-center gap-gutter-sm py-[14px] font-label text-label-lg text-light-on-surface border-b border-light-outline-variant/50"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">format_list_numbered</span>Cómo pedir</a></li>
+        <li><a href="#configurador" class="nav-link flex items-center gap-gutter-sm py-[14px] font-label text-label-lg text-light-on-surface"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">palette</span>Arma tu detalle</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ================= HERO ================= -->
+    <section data-view="inicio" class="max-w-6xl mx-auto px-page-margin pt-gutter-xl pb-section md:pt-section md:pb-section grid md:grid-cols-2 gap-gutter-xl items-center">
+      <div class="flex flex-col items-start gap-gutter-md">
+
+        <h1 id="inicio-titulo" tabindex="-1" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+          Detalles hechos a mano que <span class="text-terra italic">duran para siempre</span>
+        </h1>
+
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-xl text-pretty">
+          Inmortalizamos a tu mascota en cerámica pintada con sus rasgos exactos y su nombre, y tejemos flores en limpiapipas que nunca se marchitan. Regalos únicos, hechos pieza por pieza.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-gutter-sm w-full sm:w-auto pt-gutter-xs">
+          <a href="#configurador" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary hover:bg-light-primary-container text-light-on-primary px-gutter-lg py-gutter-md shadow-md transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg">Arma tu detalle y cotiza</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#catalogo" class="inline-flex items-center justify-center rounded-full border-2 border-light-outline text-light-on-surface hover:bg-light-surface-container px-gutter-lg py-gutter-md transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg">Ver el catálogo</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+          <span class="material-symbols-outlined text-headline-md text-terra" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span>
+          <p class="flex flex-col">
+            <span class="font-hand text-hand-lg text-light-primary leading-none">100% personalizado</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Cada pieza se hace solo para ti, igualita a tu mascota.</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Collage fotográfico real -->
+      <div class="relative pb-9">
+
+        <div class="relative">
+          <!-- Sello artesanal Artekaju -->
+          <div class="sello absolute z-10 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[112px] h-[112px] md:w-[160px] md:h-[160px]">
+            <svg class="sello-texto" viewBox="0 0 200 200" aria-hidden="true">
+              <defs><path id="sello-circulo" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"/></defs>
+              <text font-size="13.5"><textPath href="#sello-circulo">Hecho a mano · Artekaju · Para siempre ·</textPath></text>
+            </svg>
+            <img src="logo.webp" width="512" height="512" alt="" class="w-[70%] h-[70%] rounded-full object-contain" decoding="async">
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm md:gap-gutter-md">
+            <figure class="rounded-lg overflow-hidden shadow-md bg-black border border-light-outline-variant/30">
+              <img src="img/inicio-gata-calico.webp" alt="Figura de gata calicó acostada, pintada a mano en cerámica" width="900" height="900" decoding="async" class="w-full h-full object-cover aspect-square">
+            </figure>
+            <figure class="rounded-lg overflow-hidden shadow-md bg-black border border-light-outline-variant/30">
+              <img src="img/inicio-perro-taza.webp" alt="Figura de perro café asomado en una taza roja y negra con su nombre" width="900" height="900" decoding="async" class="w-full h-full object-cover aspect-square">
+            </figure>
+            <figure class="rounded-lg overflow-hidden shadow-md bg-black border border-light-outline-variant/30">
+              <img src="img/inicio-perro-hueso.webp" alt="Figura de perro blanco y negro con un hueso en la boca, pintado a mano" width="900" height="900" decoding="async" class="w-full h-full object-cover aspect-square">
+            </figure>
+            <figure class="rounded-lg overflow-hidden shadow-md bg-black border border-light-outline-variant/30">
+              <img src="img/inicio-gato-gris.webp" alt="Figura de gato blanco con manchas grises acostado, pintado a mano" width="900" height="900" decoding="async" class="w-full h-full object-cover aspect-square">
+            </figure>
+          </div>
+        </div>
+        <p class="absolute z-20 bottom-0 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-light-surface-container-lowest border border-light-outline-variant/50 shadow-md px-gutter-lg py-gutter-xs">
+          <span class="font-hand text-hand-md text-light-primary">Hecho con amor, para siempre ♡</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= PROPUESTA DE VALOR ================= -->
+    <section data-view="inicio" class="bg-light-inverse-surface text-light-inverse-on-surface" aria-labelledby="valor-titulo">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-xl md:py-section grid md:grid-cols-3 gap-gutter-xl">
+        <h2 id="valor-titulo" class="sr-only">Por qué Artekaju</h2>
+        <div class="flex flex-col gap-gutter-xs">
+          <p class="font-hand text-hand-lg text-light-inverse-primary">Tu mascota, para siempre</p>
+          <p class="font-body text-body-md text-light-inverse-on-surface/90 text-pretty">Copiamos sus manchitas, su mirada y ese gesto que solo tú conoces. Y le pintamos su nombre en la pieza.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <p class="font-hand text-hand-lg text-light-secondary-container">Flores que no se marchitan</p>
+          <p class="font-body text-body-md text-light-inverse-on-surface/90 text-pretty">Ramos en limpiapipas que conservan su color y su forma año tras año. Sin agua, sin pétalos caídos.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <p class="font-hand text-hand-lg text-ambar-soft">Hecho solo para ti</p>
+          <p class="font-body text-body-md text-light-inverse-on-surface/90 text-pretty">Eliges colores, especie, flores y dedicatoria. Ninguna pieza Artekaju es igual a otra.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATÁLOGO ================= -->
+    <section data-view="catalogo" hidden class="max-w-6xl mx-auto px-page-margin py-section" aria-labelledby="catalogo-titulo">
+      <div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-gutter-sm">
+        <p class="font-label text-label-sm uppercase text-light-secondary">Catálogo artesanal</p>
+        <h2 id="catalogo-titulo" tabindex="-1" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+          Elige el detalle que vas a regalar (o a regalarte)
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Cada pieza se hace por encargo. Explora por categoría y toca <em>Cotizar</em> en la que te enamore.
+        </p>
+      </div>
+
+      <!-- Filtro por categoría -->
+      <div class="mt-gutter-xl overflow-x-auto pb-gutter-xs">
+        <div role="group" aria-label="Filtrar catálogo" class="flex gap-gutter-sm w-max mx-auto" id="filtros">
+          <button type="button" class="filtro-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm transition-colors duration-state-change" data-filter="todos" aria-pressed="true">
+            <span class="font-label text-label-md">Todos</span>
+          </button>
+
+          <button type="button" class="filtro-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm transition-colors duration-state-change" data-filter="figuras" aria-pressed="false">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">pets</span>
+            <span class="font-label text-label-md">Figuras</span>
+          </button>
+
+          <button type="button" class="filtro-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm transition-colors duration-state-change" data-filter="materas" aria-pressed="false">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">potted_plant</span>
+            <span class="font-label text-label-md">Materas</span>
+          </button>
+
+          <button type="button" class="filtro-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm transition-colors duration-state-change" data-filter="flores" aria-pressed="false">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">local_florist</span>
+            <span class="font-label text-label-md">Flores Eternas</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Incluido en todas las piezas -->
+      <ul class="mt-gutter-lg grid grid-cols-2 md:grid-cols-4 gap-gutter-sm max-w-4xl mx-auto">
+        <li class="flex items-center gap-gutter-sm rounded-md bg-terra-soft text-on-terra-soft px-gutter-md py-gutter-sm font-label text-label-md"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>Figura en cerámica</li>
+        <li class="flex items-center gap-gutter-sm rounded-md bg-terra-soft text-on-terra-soft px-gutter-md py-gutter-sm font-label text-label-md"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>Pintada igual a tu mascota</li>
+        <li class="flex items-center gap-gutter-sm rounded-md bg-terra-soft text-on-terra-soft px-gutter-md py-gutter-sm font-label text-label-md"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>Con su nombre</li>
+        <li class="flex items-center gap-gutter-sm rounded-md bg-terra-soft text-on-terra-soft px-gutter-md py-gutter-sm font-label text-label-md"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>Impermeabilizada</li>
+      </ul>
+      <p class="mt-gutter-sm text-center font-body text-body-sm text-light-on-surface-variant">Precios en pesos colombianos. El envío no está incluido.</p>
+
+      <!-- Intro por categoría -->
+      <div class="mt-gutter-md max-w-2xl mx-auto text-center min-h-[2.5rem]" aria-live="polite">
+        <p id="filtro-intro" class="font-body text-body-md text-light-on-surface-variant"></p>
+      </div>
+
+      <!-- Grid de tarjetas -->
+      <div id="grid-catalogo" class="mt-gutter-xl grid gap-gutter-lg md:gap-gutter-xl sm:grid-cols-2 lg:grid-cols-3 items-stretch">
+
+        <!-- Las tarjetas de figuras y materas se generan desde PRODUCTOS (JS) -->
+        <!-- Las tarjetas de flores se generan desde FLORES (JS) -->
+      </div>
+    </section>
+
+    <!-- ================= PROCESO ================= -->
+    <section data-view="proceso" hidden class="bg-salvia-soft/60" aria-labelledby="proceso-titulo">
+      <div class="max-w-6xl mx-auto px-page-margin py-section">
+        <div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-gutter-sm">
+          <p class="font-label text-label-sm uppercase text-light-secondary">Cómo pedir</p>
+          <h2 id="proceso-titulo" tabindex="-1" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Tu detalle en 3 pasos
+          </h2>
+        </div>
+
+        <ol class="mt-gutter-xl grid md:grid-cols-3 gap-gutter-lg items-stretch">
+          <li class="h-full bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <span class="grid place-items-center w-11 h-11 rounded-full bg-light-primary text-light-on-primary font-display text-title-lg">1</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Cuéntanos tu idea</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Entra a <a href="#configurador" class="font-bold text-light-primary underline underline-offset-2">Arma tu detalle</a>, elige el modelo de cerámica o tus flores y dinos el nombre de tu mascota.</p>
+          </li>
+
+          <li class="h-full bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <span class="grid place-items-center w-11 h-11 rounded-full bg-light-secondary text-light-on-secondary font-display text-title-lg">2</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Envíanos sus fotos</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Necesitamos fotos de los <strong>dos costados, el lomo y la cara</strong> (a veces también el pecho y la pancita). ¿No puedes tomar fotos nuevas? Mándanos las que tengas y cuéntanos sus detalles.</p>
+          </li>
+
+          <li class="h-full bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <span class="grid place-items-center w-11 h-11 rounded-full bg-light-tertiary text-light-on-tertiary font-display text-title-lg">3</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">La pintamos en 5 días hábiles</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Empezamos cuando recibimos las fotos y el anticipo. En 5 días hábiles tu pieza está lista para enviarla.</p>
+          </li>
+        </ol>
+
+        <h3 class="mt-section text-center font-headline text-headline-md text-light-on-surface">Información importante</h3>
+        <ul class="mt-gutter-lg grid sm:grid-cols-3 gap-gutter-md">
+          <li class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">payments</span>
+            <p class="font-title text-title-lg">50% de anticipo</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">Pagas la mitad para empezar y el resto cuando el pedido está listo, antes del envío.</p>
+          </li>
+          <li class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">local_shipping</span>
+            <p class="font-title text-title-lg">Envíos a todo el país</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">El envío no está incluido en el precio. Pregúntanos el costo a tu ciudad.</p>
+          </li>
+          <li class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">schedule</span>
+            <p class="font-title text-title-lg">Precios por 30 días</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">Los precios de la cotización se mantienen 30 días desde que la recibes.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CONFIGURADOR ================= -->
+    <section data-view="configurador" hidden class="max-w-6xl mx-auto px-page-margin py-section" aria-labelledby="config-titulo">
+      <div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-gutter-sm">
+        <p class="font-label text-label-sm uppercase text-light-primary">Configurador</p>
+        <h2 id="config-titulo" tabindex="-1" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+          Arma tu detalle Artekaju
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Personalízalo en un minuto y te armamos el mensaje para WhatsApp. Sin compromiso.
+        </p>
+      </div>
+
+      <div class="mt-gutter-xl grid lg:grid-cols-5 gap-gutter-lg lg:gap-gutter-xl items-start">
+        <!-- Formulario -->
+        <form id="form-cotizador" class="lg:col-span-3 bg-light-surface-container-lowest rounded-lg p-gutter-lg md:p-gutter-xl shadow-md border border-light-outline-variant/40 flex flex-col gap-gutter-lg md:gap-gutter-xl" novalidate>
+
+          <!-- Paso 1: tipo -->
+          <fieldset class="flex flex-col gap-gutter-sm">
+            <legend class="font-title text-title-lg text-light-on-surface">1. ¿Qué quieres cotizar?</legend>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <label class="chip-radio relative cursor-pointer">
+                <input type="radio" name="producto" value="mascota" checked>
+                <span class="chip-box flex sm:flex-col items-center justify-center gap-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md font-label text-label-md sm:text-center">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pets</span>
+                  <span>Mascota</span>
+                  <small class="font-body text-body-sm opacity-80">Figura o matera en cerámica</small>
+                </span>
+              </label>
+
+              <label class="chip-radio relative cursor-pointer">
+                <input type="radio" name="producto" value="flores">
+                <span class="chip-box flex sm:flex-col items-center justify-center gap-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md font-label text-label-md sm:text-center">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_florist</span>
+                  <span>Flores eternas</span>
+                  <small class="font-body text-body-sm opacity-80">Limpiapipas</small>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Bloque Mascota -->
+          <fieldset id="bloque-mascota" class="flex flex-col gap-gutter-md border-t border-light-outline-variant/50 pt-gutter-lg">
+            <legend class="font-title text-title-lg text-light-on-surface">2. Tu mascota</legend>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Modelo de cerámica</span>
+              <select id="mascota-modelo" name="mascotaModelo" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"></select>
+            </label>
+
+            <div id="wrap-extras" class="flex flex-col gap-gutter-sm">
+              <label id="wrap-extra-frase" class="flex items-start gap-gutter-sm cursor-pointer">
+                <input id="extra-frase" type="checkbox" class="mt-1 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                <span class="font-body text-body-md">Agregar una frase más larga <strong class="font-label">(+$4.000)</strong></span>
+              </label>
+              <label id="wrap-frase-texto" class="flex flex-col gap-gutter-xs" hidden>
+                <span class="font-label text-label-md text-light-on-surface">Tu frase</span>
+                <input id="frase-texto" type="text" maxlength="60" autocomplete="off" placeholder="Ej. Siempre en nuestro corazón" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+              <label id="wrap-extra-planta" class="flex items-start gap-gutter-sm cursor-pointer" hidden>
+                <input id="extra-planta" type="checkbox" class="mt-1 rounded border-light-outline text-light-secondary focus:ring-light-secondary">
+                <span class="font-body text-body-md">Agregar una planta de tu elección <strong class="font-label">(+$6.000)</strong></span>
+              </label>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Nombre de la mascota</span>
+                <input id="mascota-nombre" name="mascotaNombre" type="text" maxlength="18" autocomplete="off" placeholder="Ej. Genova" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                <span class="font-body text-body-sm text-light-on-surface-variant"><span id="contador-nombre" class="tabular-nums">0</span>/18 caracteres</span>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Tipo de mascota</span>
+                <select id="mascota-tipo" name="mascotaTipo" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                  <option value="Gato" selected>Gato</option>
+                  <option value="Perro">Perro</option>
+                  <option value="Conejo">Conejo</option>
+                  <option value="Otra">Otra especie</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Rasgos especiales <span class="font-body text-body-sm text-light-on-surface-variant">(opcional)</span></span>
+              <input id="mascota-rasgos" name="mascotaRasgos" type="text" maxlength="120" autocomplete="off" placeholder="Ej. mancha café en el ojo, orejas caídas" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+          </fieldset>
+
+          <!-- Bloque Flores -->
+          <fieldset id="bloque-flores" class="flex flex-col gap-gutter-md border-t border-light-outline-variant/50 pt-gutter-lg" hidden>
+            <legend class="font-title text-title-lg text-light-on-surface" id="legend-flores">2. Tus flores eternas</legend>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Ramo o arreglo</span>
+              <select id="flor-modelo" name="florModelo" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none"></select>
+            </label>
+
+            <div id="wrap-otro" hidden>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Cuéntanos tu idea</span>
+                <input id="arreglo-otro" name="arregloOtro" type="text" maxlength="120" autocomplete="off" placeholder="Ej. centro de mesa para cumpleaños" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Colores que prefieres</span>
+              <input id="flores-colores" name="floresColores" type="text" maxlength="80" autocomplete="off" placeholder="Ej. flores rosadas, papel blanco y moño dorado" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Dedicatoria <span class="font-body text-body-sm text-light-on-surface-variant">(opcional)</span></span>
+              <textarea id="flores-dedicatoria" name="floresDedicatoria" rows="2" maxlength="160" placeholder="Ej. Para mamá, que florece cada día ♡" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none resize-none"></textarea>
+              <span class="font-body text-body-sm text-light-on-surface-variant"><span id="contador-dedicatoria" class="tabular-nums">0</span>/160 caracteres</span>
+            </label>
+          </fieldset>
+
+          <!-- Datos del cliente -->
+          <fieldset class="flex flex-col gap-gutter-md border-t border-light-outline-variant/50 pt-gutter-lg">
+            <legend class="font-title text-title-lg text-light-on-surface" id="legend-datos">3. Tus datos</legend>
+            <div class="grid sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Tu nombre</span>
+                <input id="cliente-nombre" name="clienteNombre" type="text" maxlength="40" autocomplete="given-name" placeholder="Ej. Laura" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Ciudad de entrega</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg">location_on</span>
+                  <input id="cliente-ciudad" name="clienteCiudad" type="text" maxlength="40" autocomplete="address-level2" placeholder="Ej. Bogotá" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                </div>
+              </label>
+            </div>
+          </fieldset>
+
+          <p id="form-error" class="hidden rounded bg-light-error-container text-light-on-error-container font-label text-label-md px-gutter-md py-gutter-sm" role="alert"></p>
+
+          <button type="submit" class="w-full inline-flex justify-center items-center gap-gutter-sm rounded-full bg-whatsapp hover:bg-whatsapp-hover text-on-whatsapp px-gutter-lg py-gutter-md shadow-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+            <span class="font-label text-label-lg">Cotizar por WhatsApp</span>
+          </button>
+
+          <p class="text-center font-body text-body-sm text-light-on-surface-variant">
+            Se abrirá WhatsApp con tu pedido listo. Solo tienes que enviarlo y adjuntar tus fotos.
+          </p>
+        </form>
+
+        <!-- Vista previa en vivo -->
+        <aside class="lg:col-span-2 lg:sticky lg:top-32 flex flex-col gap-gutter-md" aria-label="Vista previa del pedido">
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+            <p class="font-label text-label-sm uppercase text-light-on-surface-variant">Vista previa en vivo</p>
+
+            <!-- Modelo elegido y precio -->
+            <div id="preview-modelo" class="flex items-center gap-gutter-md">
+              <img id="preview-modelo-img" src="img/gato-sentado.webp" alt="" width="720" height="720" class="w-20 h-20 rounded-md object-cover bg-black shrink-0">
+              <div class="min-w-0">
+                <p id="preview-modelo-nombre" class="font-title text-title-lg text-light-on-surface">Gato sentado</p>
+                <p id="preview-modelo-meta" class="font-body text-body-sm text-light-on-surface-variant"></p>
+                <p id="preview-precio" class="mt-gutter-xs font-display text-headline-md text-light-primary tabular-nums"></p>
+              </div>
+            </div>
+            <p id="preview-precio-nota" class="font-body text-body-sm text-light-on-surface-variant -mt-gutter-xs"></p>
+
+            <!-- Letrero mascota -->
+            <div id="preview-letrero" class="flex flex-col items-center">
+              <svg width="160" height="44" viewBox="0 0 160 44" aria-hidden="true">
+                <circle cx="80" cy="6" r="4" fill="#87736D"></circle>
+                <path class="letrero-cuerda" d="M80 6 L28 42 M80 6 L132 42"></path>
+              </svg>
+              <div class="letrero-madera -mt-1 rounded px-gutter-xl py-gutter-sm min-w-[180px] max-w-full text-center">
+                <p id="preview-nombre" class="font-hand text-hand-lg text-light-on-surface break-words leading-none">Tu mascota</p>
+              </div>
+              <p id="preview-mascota-meta" class="mt-gutter-md font-body text-body-sm text-light-on-surface-variant text-center"></p>
+            </div>
+
+            <!-- Tarjeta dedicatoria -->
+            <div id="preview-flores" class="hidden">
+              <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-md">
+                  <img id="preview-flor-img" src="img/ramo-tortola.webp" alt="" width="800" height="800" class="w-16 h-16 rounded-md object-cover shrink-0">
+                  <div class="min-w-0">
+                    <p class="font-title text-title-lg text-light-on-surface" id="preview-arreglo">Ramo Tórtola</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" id="preview-flor-incluye"></p>
+                    <p class="font-display text-title-lg text-light-secondary tabular-nums" id="preview-flor-precio"></p>
+                  </div>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant" id="preview-colores">Colores por definir</p>
+                <p class="mt-gutter-xs font-hand text-hand-md text-light-primary break-words" id="preview-dedicatoria">Tu dedicatoria aparecerá aquí ♡</p>
+              </div>
+            </div>
+
+            <div class="border-t border-light-outline-variant/70 pt-gutter-md flex items-baseline justify-between gap-gutter-sm">
+              <p class="font-label text-label-md text-light-on-surface">Total de referencia</p>
+              <p id="preview-total" class="font-display text-headline-md text-light-primary tabular-nums"></p>
+            </div>
+            <p id="preview-total-nota" class="-mt-gutter-sm font-body text-body-sm text-light-on-surface-variant"></p>
+          </div>
+
+          <div class="bg-light-inverse-surface text-light-inverse-on-surface rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <p class="font-label text-label-sm uppercase text-ambar-soft">Mensaje que enviarás</p>
+            <pre id="preview-mensaje" class="whitespace-pre-wrap break-words font-body text-body-sm text-light-inverse-on-surface/90 max-h-72 overflow-auto"></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= CIERRE ================= -->
+    <section data-view="inicio catalogo proceso" class="bg-light-primary text-light-on-primary">
+      <div class="max-w-4xl mx-auto px-page-margin py-section text-center flex flex-col items-center gap-gutter-md">
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary text-balance">
+          Hay recuerdos que merecen quedarse para siempre
+        </h2>
+        <p class="font-body text-body-lg text-light-on-primary/90 text-pretty">
+          Tu mascota en cerámica, tus flores sin marchitarse. Hagámoslo juntos.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-gutter-sm pt-gutter-xs">
+          <a href="#configurador" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container px-gutter-lg py-gutter-md transition-colors duration-state-change">
+            <span class="font-label text-label-lg">Arma tu detalle</span>
+          </a>
+          <a href="https://www.instagram.com/arte_kaju/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full border-2 border-light-on-primary/60 text-light-on-primary hover:bg-light-on-primary/10 px-gutter-lg py-gutter-md transition-colors duration-state-change">
+            <span class="font-label text-label-lg">Ver más en Instagram @arte_kaju</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface/85">
+    <div class="max-w-6xl mx-auto px-page-margin pt-section pb-gutter-xl grid gap-gutter-xl md:grid-cols-[auto_1fr_auto] md:items-center">
+      <div class="flex items-center gap-gutter-md">
+        <span class="grid place-items-center w-24 h-24 md:w-28 md:h-28 rounded-full bg-crema ring-4 ring-terra/40 shrink-0">
+          <img src="logo.webp" width="512" height="512" alt="Logo Artekaju" class="w-[92%] h-[92%] rounded-full object-contain" loading="lazy" decoding="async">
+        </span>
+        <div>
+          <p class="font-title text-headline-md text-light-inverse-on-surface">Artekaju</p>
+          <p class="font-hand text-hand-md text-light-inverse-primary">Detalles hechos a mano que duran para siempre</p>
+        </div>
+      </div>
+      <nav aria-label="Enlaces del pie" class="md:justify-self-center">
+        <ul class="flex flex-wrap gap-x-gutter-lg gap-y-gutter-sm font-label text-label-md">
+          <li><a href="#catalogo" class="hover:text-mostaza transition-colors duration-state-change">Catálogo</a></li>
+          <li><a href="#proceso" class="hover:text-mostaza transition-colors duration-state-change">Cómo pedir</a></li>
+          <li><a href="#configurador" class="hover:text-mostaza transition-colors duration-state-change">Arma tu detalle</a></li>
+        </ul>
+      </nav>
+      <a href="https://www.instagram.com/arte_kaju/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs self-start md:self-auto rounded-full border-2 border-light-inverse-on-surface/30 hover:border-mostaza hover:text-mostaza px-gutter-lg py-gutter-sm font-label text-label-md transition-colors duration-state-change">Síguenos en Instagram @arte_kaju</a>
+    </div>
+    <div class="border-t border-light-inverse-on-surface/10">
+      <p class="max-w-6xl mx-auto px-page-margin py-gutter-md font-body text-body-sm text-light-inverse-on-surface/60">Cada pieza se hace por encargo, a mano y con amor.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a id="wa-flotante" href="#configurador" aria-label="Arma tu pedido y cotiza por WhatsApp" class="fixed bottom-4 right-4 z-50 grid place-items-center w-14 h-14 rounded-full bg-whatsapp hover:bg-whatsapp-hover text-on-whatsapp shadow-lg transition-transform duration-state-change hover:scale-105">
+    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">chat</span>
+  </a>
+
+  <script>
+  (function () {
+    'use strict';
+
+    /* ============ CONFIGURACIÓN ============ */
+    const WHATSAPP_NUMBER = '573222907713';
+
+    /* ============ SEGURIDAD: SANITIZACIÓN ============ */
+    function sanitize(value, maxLen) {
+      return String(value == null ? '' : value)
+        .normalize('NFC')
+        .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F\u200B-\u200F\u202A-\u202E\u2066-\u2069]/g, '')
+        .replace(/[<>`]/g, '')
+        .replace(/[ \t]+/g, ' ')
+        .replace(/\n{3,}/g, '\n\n')
+        .trim()
+        .slice(0, maxLen);
+    }
+    const oneLine = (v, max) => sanitize(v, max).replace(/\s*\n\s*/g, ' ');
+
+    const ALLOWED = {
+      producto: ['mascota', 'flores'],
+      tipo:     ['Perro', 'Gato', 'Conejo', 'Otra'],
+    };
+    const pick = (list, v, fallback) => (list.includes(v) ? v : fallback);
+
+    const $  = (s, ctx = document) => ctx.querySelector(s);
+    const $$ = (s, ctx = document) => Array.from(ctx.querySelectorAll(s));
+
+    /* ============ NAVEGACIÓN POR VISTAS ============ */
+    const VISTAS = {
+      inicio:       { titulo: 'Artekaju · Detalles hechos a mano que duran para siempre', foco: 'inicio-titulo' },
+      catalogo:     { titulo: 'Catálogo · Artekaju', foco: 'catalogo-titulo' },
+      proceso:      { titulo: 'Cómo pedir · Artekaju', foco: 'proceso-titulo' },
+      configurador: { titulo: 'Arma tu detalle · Artekaju', foco: 'config-titulo' },
+    };
+    const secciones = Array.from(document.querySelectorAll('[data-view]'));
+    const mainEl = document.getElementById('contenido');
+    const waFlotante = document.getElementById('wa-flotante');
+    const menuBtn = document.getElementById('menu-btn');
+    const menuMovil = document.getElementById('menu-movil');
+    const menuIcon = document.getElementById('menu-icon');
+    let vistaActual = null;
+
+    const vistaDesdeHash = () => {
+      let v = location.hash.replace(/^#/, '');
+      try { v = decodeURIComponent(v); } catch (_) { return 'inicio'; }
+      return Object.prototype.hasOwnProperty.call(VISTAS, v) ? v : 'inicio';
+    };
+
+    function cerrarMenu() {
+      menuMovil.hidden = true;
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.setAttribute('aria-label', 'Abrir menú');
+      menuIcon.textContent = 'menu';
+    }
+    menuBtn.addEventListener('click', () => {
+      const abrir = menuMovil.hidden;
+      menuMovil.hidden = !abrir;
+      menuBtn.setAttribute('aria-expanded', String(abrir));
+      menuBtn.setAttribute('aria-label', abrir ? 'Cerrar menú' : 'Abrir menú');
+      menuIcon.textContent = abrir ? 'close' : 'menu';
+    });
+
+    function mostrarVista(v, { enfocar = true } = {}) {
+      if (!Object.prototype.hasOwnProperty.call(VISTAS, v)) v = 'inicio';
+      cerrarMenu();
+      if (v !== vistaActual) {
+        secciones.forEach(s => { s.hidden = !s.dataset.view.split(' ').includes(v); });
+        mainEl.classList.remove('view-enter'); void mainEl.offsetWidth; mainEl.classList.add('view-enter');
+        document.title = VISTAS[v].titulo;
+        document.querySelectorAll('.nav-link').forEach(a => {
+          if (a.getAttribute('href') === '#' + v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+        });
+        waFlotante.hidden = v === 'configurador';
+        vistaActual = v;
+      }
+      window.scrollTo(0, 0);
+      if (enfocar) { const t = document.getElementById(VISTAS[v].foco); if (t) t.focus({ preventScroll: true }); }
+    }
+
+    function irA(v) {
+      if ('#' + v !== location.hash) history.pushState(null, '', '#' + v);
+      mostrarVista(v);
+    }
+
+    // Todos los enlaces internos (#inicio, #catalogo, ...) cambian de vista en lugar de desplazar
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const v = a.getAttribute('href').slice(1);
+      if (!Object.prototype.hasOwnProperty.call(VISTAS, v)) return;
+      e.preventDefault();
+      irA(v);
+    });
+    window.addEventListener('popstate', () => mostrarVista(vistaDesdeHash()));
+    mostrarVista(vistaDesdeHash(), { enfocar: false });
+
+    /* ============ HEADER COMPACTO ============ */
+    const header = document.getElementById('site-header');
+    const onScroll = () => header.classList.toggle('is-compact', window.scrollY > 24);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    /* ============ PRODUCTOS (catálogo de gatitos) ============ */
+    // Para cambiar precios o agregar piezas, edita solo esta lista.
+    const PRODUCTOS = [
+      { id: 'gato-sentado',    nombre: 'Gato sentado',          tipo: 'Figura hueca',   cat: 'figuras', medidas: '21 × 15 cm', precio: 50000, frase: true,  nombreEn: 'en la parte inferior' },
+      { id: 'gato-mono',       nombre: 'Gato con moño',         tipo: 'Figura hueca',   cat: 'figuras', medidas: '19 × 14 cm', precio: 50000, frase: true,  nombreEn: 'en la parte inferior' },
+      { id: 'gato-garrita',    nombre: 'Gato garrita',          tipo: 'Figura maciza',  cat: 'figuras', medidas: '16 × 10 cm', precio: 45000, frase: true,  nombreEn: 'en la parte inferior' },
+      { id: 'gato-pocillo',    nombre: 'Gato posando en pocillo', tipo: 'Figura maciza', cat: 'figuras', medidas: '14 × 14 cm', precio: 38000, frase: true,  nombreEn: 'en el frente del pocillo' },
+      { id: 'gato-acostado',   nombre: 'Gato acostado',         tipo: 'Figura maciza',  cat: 'figuras', medidas: '9 × 14 cm',  precio: 38000, frase: true,  nombreEn: 'en la parte inferior' },
+      { id: 'gato-acurrucado', nombre: 'Gato acurrucado',       tipo: 'Figura maciza',  cat: 'figuras', medidas: '8 × 13 cm',  precio: 38000, frase: true,  nombreEn: 'en la parte inferior' },
+      { id: 'gato-posando',    nombre: 'Gato posando',          tipo: 'Figura maciza',  cat: 'figuras', medidas: '11 × 14 cm', precio: 38000, frase: true,  nombreEn: 'en la parte inferior' },
+      { id: 'set-gatitos',     nombre: 'Set x4 gatitos',        tipo: 'Mini figuras',   cat: 'figuras', medidas: '7 cm de alto', precio: 24000, frase: false, nombreEn: 'en la parte inferior' },
+      { id: 'gato-esponjado',  nombre: 'Gato esponjado',        tipo: 'Mini figura',    cat: 'figuras', medidas: '7 × 6 cm',   precio: 20000, frase: false, nombreEn: 'en la parte inferior' },
+      { id: 'gato-animado',    nombre: 'Gato animado',          tipo: 'Mini figura',    cat: 'figuras', medidas: '7 × 6 cm',   precio: 15000, frase: false, nombreEn: 'en la parte inferior' },
+      { id: 'gato-esponjita',  nombre: 'Gato esponjita',        tipo: 'Mini figura',    cat: 'figuras', medidas: '6 × 6 cm',   precio: 15000, frase: false, nombreEn: 'en la parte inferior' },
+      { id: 'matera-jugando',  nombre: 'Gato jugando',          tipo: 'Matera',         cat: 'materas', medidas: '10 × 13 cm', precio: 38000, planta: true, nombreEn: 'en la parte inferior' },
+      { id: 'matera-lado',     nombre: 'Gato de lado',          tipo: 'Matera',         cat: 'materas', medidas: '12 × 10 cm', precio: 38000, planta: true, nombreEn: 'en la parte inferior' },
+      { id: 'matera-acostado', nombre: 'Gato acostado',         tipo: 'Matera',         cat: 'materas', medidas: '9 × 14 cm',  precio: 38000, planta: true, nombreEn: 'en la parte inferior' },
+    ];
+    const POR_DEFINIR = { id: 'por-definir', nombre: 'Aún no sé / quiero asesoría', tipo: 'Por definir', cat: '', medidas: '', precio: 0, nombreEn: 'en la pieza' };
+    const PRODUCTO_POR_ID = Object.fromEntries(PRODUCTOS.map(p => [p.id, p]));
+    const EXTRA_FRASE = 4000, EXTRA_PLANTA = 6000;
+    const precio = n => '$' + n.toLocaleString('es-CO');
+
+    // Tarjetas del catálogo (se construyen con createElement + textContent: sin HTML inyectado)
+    (function crearTarjetas() {
+      const grid = document.getElementById('grid-catalogo');
+      const ancla = grid.firstElementChild;
+      const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+      PRODUCTOS.forEach(p => {
+        const esMatera = p.cat === 'materas';
+        const card = el('article', 'catalog-card h-full bg-light-surface-container-lowest rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-md');
+        card.dataset.category = p.cat;
+        const img = el('img', 'w-full aspect-square object-cover rounded-md bg-black');
+        img.src = 'img/' + p.id + '.webp'; img.alt = p.nombre + ' (' + p.tipo.toLowerCase() + ') en cerámica, ' + p.medidas;
+        img.width = 720; img.height = 720; img.loading = 'lazy'; img.decoding = 'async';
+        const head = el('header', 'flex flex-col gap-gutter-xs');
+        head.append(el('span', 'self-start rounded-full font-label text-label-sm px-gutter-md py-gutter-xs ' + (esMatera ? 'bg-salvia-soft text-on-salvia-soft' : 'bg-terra-soft text-on-terra-soft'), p.tipo));
+        head.append(el('h3', 'font-title text-title-lg text-light-on-surface', p.nombre));
+        const fila = el('div', 'flex items-end justify-between gap-gutter-sm');
+        fila.append(el('p', 'font-body text-body-sm text-light-on-surface-variant', p.medidas));
+        fila.append(el('p', 'font-display text-headline-md text-light-primary tabular-nums', precio(p.precio)));
+        const nota = el('p', 'font-body text-body-sm text-light-on-surface-variant flex-1',
+          esMatera ? 'Agrega una planta de tu elección por ' + precio(EXTRA_PLANTA) + '.'
+          : p.frase ? 'Nombre ' + p.nombreEn + '. ¿Una frase más larga? +' + precio(EXTRA_FRASE) + '.'
+          : 'Nombre ' + p.nombreEn + '.');
+        const btn = el('button', 'btn-cotizar w-full rounded-full bg-light-inverse-surface hover:bg-light-primary text-light-inverse-on-surface hover:text-light-on-primary py-gutter-md px-gutter-lg transition-colors duration-state-change font-label text-label-lg', 'Cotizar ' + p.nombre.toLowerCase());
+        btn.type = 'button'; btn.dataset.producto = 'mascota'; btn.dataset.modelo = p.id;
+        const pie = el('footer'); pie.append(btn);
+        card.append(img, head, fila, nota, pie);
+        grid.insertBefore(card, ancla);
+      });
+    })();
+
+    // Opciones del selector de modelo
+    (function crearOpciones() {
+      const sel = document.getElementById('mascota-modelo');
+      const grupos = [['Figuras grandes (huecas)', p => p.tipo === 'Figura hueca'], ['Figuras macizas', p => p.tipo === 'Figura maciza'],
+                      ['Mini figuras', p => p.tipo.startsWith('Mini')], ['Materas', p => p.cat === 'materas']];
+      grupos.forEach(([etq, f]) => {
+        const g = document.createElement('optgroup'); g.label = etq;
+        PRODUCTOS.filter(f).forEach(p => { const o = document.createElement('option'); o.value = p.id; o.textContent = p.nombre + ' · ' + precio(p.precio); g.append(o); });
+        sel.append(g);
+      });
+      const o = document.createElement('option'); o.value = POR_DEFINIR.id; o.textContent = POR_DEFINIR.nombre; sel.append(o);
+    })();
+
+    /* ============ FLORES ETERNAS (catálogo de ramos) ============ */
+    // Para cambiar precios o agregar ramos, edita solo esta lista.
+    const PERSO_RAMO = 'Personaliza el color de las flores, el papel coreano y el moño (según disponibilidad).';
+    const PERSO_MATERA = 'Personaliza el color de las flores y el tono café de la base. Incluye caja de acetato.';
+    const FLORES = [
+      { id: 'ramo-girasol',      nombre: 'Ramo Girasol',      tipo: 'Ramo',             precio: 30000, incluye: '1 girasol grande',                    perso: PERSO_RAMO },
+      { id: 'ramo-colibri',      nombre: 'Ramo Colibrí',      tipo: 'Ramo',             precio: 40000, incluye: '1 tulipán y 1 girasol grande',        perso: PERSO_RAMO },
+      { id: 'ramo-tortola',      nombre: 'Ramo Tórtola',      tipo: 'Ramo',             precio: 50000, incluye: '3 lirios y 1 gerbera',                perso: PERSO_RAMO },
+      { id: 'ramo-copeton',      nombre: 'Ramo Copetón',      tipo: 'Ramo',             precio: 55000, incluye: '3 tulipanes, 1 lirio y follaje',      perso: PERSO_RAMO },
+      { id: 'ramo-picaflor',     nombre: 'Ramo Picaflor',     tipo: 'Ramo',             precio: 60000, incluye: '5 tulipanes',                         perso: PERSO_RAMO },
+      { id: 'ramo-mirlo',        nombre: 'Ramo Mirlo',        tipo: 'Ramo',             precio: 60000, incluye: '3 gerberas, 1 tulipán y 1 lirio',     perso: PERSO_RAMO },
+      { id: 'ramo-guacamaya',    nombre: 'Ramo Guacamaya',    tipo: 'Ramo con peluche', precio: 100000, incluye: '1 peluche y 3 flores de tu elección', perso: PERSO_RAMO },
+      { id: 'florero-torcaza',   nombre: 'Florero Torcaza',   tipo: 'Florero',          precio: 60000, incluye: '5 mini lirios, 2 amapolas y florero', perso: 'Personaliza el color de las flores, del florero y el moño (según disponibilidad).' },
+      { id: 'matera-campanitas', nombre: 'Matera Campanitas', tipo: 'Matera de flores', precio: 30000, incluye: 'Campanitas en matera tejida',         perso: PERSO_MATERA },
+      { id: 'matera-gerbera',    nombre: 'Matera Gerbera',    tipo: 'Matera de flores', precio: 30000, incluye: 'Gerbera en matera tejida',            perso: PERSO_MATERA },
+      { id: 'matera-lili',       nombre: 'Matera Lili',       tipo: 'Matera de flores', precio: 30000, incluye: 'Lirio en matera tejida',              perso: PERSO_MATERA },
+    ];
+    const FLOR_POR_DEFINIR = { id: 'por-definir', nombre: 'Aún no sé / quiero asesoría', tipo: '', precio: 0, incluye: 'Te ayudamos a elegir' };
+    const FLOR_OTRO = { id: 'otro', nombre: 'Otra idea', tipo: '', precio: 0, incluye: '' };
+    const FLOR_POR_ID = Object.fromEntries([...FLORES, FLOR_POR_DEFINIR, FLOR_OTRO].map(f => [f.id, f]));
+
+    (function crearTarjetasFlores() {
+      const grid = document.getElementById('grid-catalogo');
+      const ancla = null;
+      const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+      FLORES.forEach(f => {
+        const card = el('article', 'catalog-card h-full bg-light-surface-container-lowest rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-md');
+        card.dataset.category = 'flores';
+        const img = el('img', 'w-full aspect-square object-cover rounded-md bg-salvia-soft');
+        img.src = 'img/' + f.id + '.webp'; img.alt = f.nombre + ' en limpiapipas: ' + f.incluye;
+        img.width = 800; img.height = 800; img.loading = 'lazy'; img.decoding = 'async';
+        const head = el('header', 'flex flex-col gap-gutter-xs');
+        head.append(el('span', 'self-start rounded-full font-label text-label-sm px-gutter-md py-gutter-xs bg-salvia-soft text-on-salvia-soft', f.tipo));
+        head.append(el('h3', 'font-title text-title-lg text-light-on-surface', f.nombre));
+        const fila = el('div', 'flex items-end justify-between gap-gutter-sm');
+        fila.append(el('p', 'font-body text-body-sm text-light-on-surface-variant', f.incluye));
+        fila.append(el('p', 'font-display text-headline-md text-light-secondary tabular-nums shrink-0', precio(f.precio)));
+        const nota = el('p', 'font-body text-body-sm text-light-on-surface-variant flex-1', f.perso);
+        const btn = el('button', 'btn-cotizar w-full rounded-full bg-light-inverse-surface hover:bg-light-secondary text-light-inverse-on-surface hover:text-light-on-secondary py-gutter-md px-gutter-lg transition-colors duration-state-change font-label text-label-lg', 'Cotizar ' + f.nombre.toLowerCase());
+        btn.type = 'button'; btn.dataset.producto = 'flores'; btn.dataset.flor = f.id;
+        const pie = el('footer'); pie.append(btn);
+        card.append(img, head, fila, nota, pie);
+        grid.insertBefore(card, ancla);
+      });
+    })();
+
+    (function crearOpcionesFlores() {
+      const sel = document.getElementById('flor-modelo');
+      [['Ramos', f => f.tipo.startsWith('Ramo')], ['Materas de flores', f => f.tipo === 'Matera de flores'], ['Floreros', f => f.tipo === 'Florero']].forEach(([etq, fn]) => {
+        const g = document.createElement('optgroup'); g.label = etq;
+        FLORES.filter(fn).forEach(f => { const o = document.createElement('option'); o.value = f.id; o.textContent = f.nombre + ' · ' + precio(f.precio); g.append(o); });
+        sel.append(g);
+      });
+      [FLOR_POR_DEFINIR, FLOR_OTRO].forEach(f => { const o = document.createElement('option'); o.value = f.id; o.textContent = f.nombre; sel.append(o); });
+    })();
+
+    /* ============ FILTRO DEL CATÁLOGO ============ */
+    const INTROS = {
+      todos:    'Dos mundos hechos a mano con el mismo propósito: que tu recuerdo dure para siempre.',
+      figuras:  'Elige la pose y la pintamos igual a tu gato: sus manchitas, sus ojos y su nombre en la pieza.',
+      materas:  'Tu gato hecho matera: perfecta para una suculenta o una flor eterna. Te ofrecemos la planta por $6.000.',
+      flores:   'Ramos, materas y floreros en limpiapipas que nunca se marchitan. Tú eliges los colores de las flores, el papel y el moño.',
+    };
+    const filtroBtns = $$('.filtro-btn');
+    const cards = $$('#grid-catalogo .catalog-card');
+    const intro = $('#filtro-intro');
+    let filtroTimer = null;
+
+    function aplicarFiltro(cat) {
+      if (!Object.prototype.hasOwnProperty.call(INTROS, cat)) cat = 'todos';
+      filtroBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === cat)));
+      intro.textContent = INTROS[cat];
+
+      clearTimeout(filtroTimer);
+      const show = c => cat === 'todos' || c.dataset.category === cat;
+
+      cards.forEach(c => { if (!show(c) && !c.classList.contains('is-hidden')) c.classList.add('is-hiding'); });
+
+      filtroTimer = setTimeout(() => {
+        cards.forEach(c => {
+          if (show(c)) {
+            c.classList.remove('is-hidden');
+            c.classList.add('is-hiding');
+            requestAnimationFrame(() => requestAnimationFrame(() => c.classList.remove('is-hiding')));
+          } else {
+            c.classList.add('is-hidden');
+            c.classList.remove('is-hiding');
+          }
+        });
+      }, 220);
+    }
+    filtroBtns.forEach(b => b.addEventListener('click', () => aplicarFiltro(b.dataset.filter)));
+    aplicarFiltro('todos');
+
+    /* ============ COTIZADOR ============ */
+    const form = $('#form-cotizador');
+    const bloqueMascota = $('#bloque-mascota');
+    const bloqueFlores  = $('#bloque-flores');
+    const legendFlores  = $('#legend-flores');
+    const wrapOtro      = $('#wrap-otro');
+    const errorBox      = $('#form-error');
+
+    const inModelo = $('#mascota-modelo');
+    const inFrase = $('#extra-frase');
+    const inFraseTxt = $('#frase-texto');
+    const inPlanta = $('#extra-planta');
+    const inNombre = $('#mascota-nombre');
+    const inTipo   = $('#mascota-tipo');
+    const inRasgos = $('#mascota-rasgos');
+    const inFlor   = $('#flor-modelo');
+    const inOtro   = $('#arreglo-otro');
+    const inColores = $('#flores-colores');
+    const inDedic  = $('#flores-dedicatoria');
+    const inCliente = $('#cliente-nombre');
+    const inCiudad = $('#cliente-ciudad');
+
+    const pvLetrero = $('#preview-letrero');
+    const pvNombre  = $('#preview-nombre');
+    const pvMeta    = $('#preview-mascota-meta');
+    const pvFlores  = $('#preview-flores');
+    const pvArreglo = $('#preview-arreglo');
+    const pvColores = $('#preview-colores');
+    const pvDedic   = $('#preview-dedicatoria');
+    const pvMensaje = $('#preview-mensaje');
+
+    const radioVal = name => { const r = form.querySelector('input[name="' + name + '"]:checked'); return r ? r.value : ''; };
+    const setRadio = (name, value) => {
+      const r = $$('input[name="' + name + '"]', form).find(x => x.value === value);
+      if (r) r.checked = true;
+    };
+
+    function leerEstado() {
+      const producto = pick(ALLOWED.producto, radioVal('producto'), 'mascota');
+      return {
+        producto,
+        modelo:      PRODUCTO_POR_ID[inModelo.value] || POR_DEFINIR,
+        frase:       inFrase.checked,
+        fraseTexto:  oneLine(inFraseTxt.value, 60),
+        planta:      inPlanta.checked,
+        nombre:      oneLine(inNombre.value, 18),
+        tipo:        pick(ALLOWED.tipo, inTipo.value, 'Perro'),
+        rasgos:      oneLine(inRasgos.value, 120),
+        arreglo:     FLOR_POR_ID[inFlor.value] || FLOR_POR_DEFINIR,
+        otro:        oneLine(inOtro.value, 120),
+        colores:     oneLine(inColores.value, 80),
+        dedicatoria: sanitize(inDedic.value, 160),
+        cliente:     oneLine(inCliente.value, 40),
+        ciudad:      oneLine(inCiudad.value, 40),
+      };
+    }
+
+    function calcular(s) {
+      const conMascota = s.producto !== 'flores', conFlores = s.producto !== 'mascota';
+      const m = s.modelo;
+      const frase = !!(conMascota && m.frase && s.frase);
+      const planta = !!(conMascota && m.planta && s.planta);
+      const mascota = conMascota && m.precio ? m.precio + (frase ? EXTRA_FRASE : 0) + (planta ? EXTRA_PLANTA : 0) : 0;
+      const flor = conFlores ? s.arreglo.precio : 0;
+      const completo = (!conMascota || !!m.precio) && (!conFlores || !!s.arreglo.precio);
+      return { frase, planta, mascota, flor, total: mascota + flor, completo };
+    }
+
+    function construirMensaje(s) {
+      const L = [];
+      L.push('¡Hola, Artekaju!');
+      L.push(s.cliente ? 'Soy ' + s.cliente + ' y quiero cotizar un detalle hecho a mano:' : 'Quiero cotizar un detalle hecho a mano:');
+      L.push('');
+
+      const titulo = {
+        mascota: '*Mascota personalizada*',
+        flores: '*Flores eternas en limpiapipas*',
+      }[s.producto];
+      L.push(titulo);
+
+      if (s.producto !== 'flores') {
+        const c = calcular(s);
+        L.push('• Modelo: ' + s.modelo.nombre + (s.modelo.precio ? ' (' + s.modelo.tipo.toLowerCase() + ', ' + s.modelo.medidas + ') · ' + precio(s.modelo.precio) : ''));
+        L.push('• Mascota: ' + s.tipo);
+        L.push('• Nombre (' + s.modelo.nombreEn + '): ' + (s.nombre || '(por definir)'));
+        if (s.rasgos) L.push('• Rasgos especiales: ' + s.rasgos);
+        if (c.frase) L.push('• Frase más larga (+' + precio(EXTRA_FRASE) + '): "' + (s.fraseTexto || 'por definir') + '"');
+        if (c.planta) L.push('• Con planta de mi elección (+' + precio(EXTRA_PLANTA) + ')');
+      }
+      if (s.producto !== 'mascota') {
+        const a = s.arreglo;
+        L.push('• Flores: ' + (a.id === 'otro' ? 'Otra idea' + (s.otro ? ' — ' + s.otro : '') : a.nombre + (a.precio ? ' (' + a.incluye + ') · ' + precio(a.precio) : '')));
+        L.push('• Colores: ' + (s.colores || '(me ayudan a elegir)'));
+        if (s.dedicatoria) L.push('• Dedicatoria: "' + s.dedicatoria.replace(/\n/g, ' / ') + '"');
+      }
+      if (s.ciudad) L.push('• Ciudad de entrega: ' + s.ciudad);
+      const ct = calcular(s);
+      if (ct.total) L.push('• ' + (ct.completo ? 'Total de referencia: ' : 'Total parcial (falta cotizar una parte): ') + precio(ct.total) + ' (sin envío)');
+
+      L.push('');
+      L.push(s.producto === 'flores'
+        ? '¿Me confirman disponibilidad, tiempo de entrega y el valor del envío? ¡Gracias!'
+        : 'Ahora les envío fotos de mi mascota (los dos costados, el lomo y la cara). ¿Me confirman el valor del envío y cómo pago el anticipo? ¡Gracias!');
+      return L.join('\n');
+    }
+
+    function render() {
+      const s = leerEstado();
+      const conMascota = s.producto !== 'flores';
+      const conFlores  = s.producto !== 'mascota';
+
+      bloqueMascota.hidden = !conMascota;
+      bloqueMascota.disabled = !conMascota;
+      bloqueFlores.hidden = !conFlores;
+      bloqueFlores.disabled = !conFlores;
+      legendFlores.textContent = '2. Tus flores eternas';
+      $('#legend-datos').textContent = '3. Tus datos';
+      wrapOtro.hidden = s.arreglo.id !== 'otro';
+
+      pvLetrero.classList.toggle('hidden', !conMascota);
+      pvNombre.textContent = s.nombre || 'Tu mascota';
+      pvMeta.textContent = 'Nombre ' + s.modelo.nombreEn + ' · ' + s.tipo + (s.rasgos ? ' · ' + s.rasgos : '');
+
+      const c = calcular(s);
+      $('#preview-modelo').classList.toggle('hidden', !conMascota);
+      $('#preview-precio-nota').classList.toggle('hidden', !conMascota);
+      $('#wrap-extra-frase').hidden = !s.modelo.frase;
+      $('#wrap-frase-texto').hidden = !c.frase;
+      $('#wrap-extra-planta').hidden = !s.modelo.planta;
+      const pvImg = $('#preview-modelo-img');
+      if (s.modelo.precio) { pvImg.src = 'img/' + s.modelo.id + '.webp'; pvImg.hidden = false; } else { pvImg.hidden = true; }
+      $('#preview-modelo-nombre').textContent = s.modelo.nombre;
+      $('#preview-modelo-meta').textContent = s.modelo.precio ? s.modelo.tipo + ' · ' + s.modelo.medidas : 'Te ayudamos a elegir el modelo';
+      $('#preview-precio').textContent = c.mascota ? precio(c.mascota) : 'A cotizar';
+      $('#preview-precio-nota').textContent = c.mascota ? (c.frase || c.planta ? 'Incluye los extras que elegiste.' : '') : 'Te enviamos el precio por WhatsApp.';
+
+      pvFlores.classList.toggle('hidden', !conFlores);
+      const a = s.arreglo, pvFlorImg = $('#preview-flor-img');
+      pvArreglo.textContent = a.id === 'otro' ? (s.otro ? 'Otra idea: ' + s.otro : 'Otra idea') : a.nombre;
+      $('#preview-flor-incluye').textContent = a.incluye;
+      $('#preview-flor-precio').textContent = a.precio ? precio(a.precio) : 'A cotizar';
+      if (a.precio) { pvFlorImg.src = 'img/' + a.id + '.webp'; pvFlorImg.hidden = false; } else { pvFlorImg.hidden = true; }
+      $('#preview-total').textContent = c.total ? precio(c.total) : 'A cotizar';
+      $('#preview-total-nota').textContent = c.total
+        ? (c.completo ? 'El envío no está incluido.' : 'Falta cotizar una parte. El envío no está incluido.')
+        : 'Te enviamos el precio por WhatsApp.';
+      pvColores.textContent = s.colores ? 'Colores: ' + s.colores : 'Colores por definir';
+      pvDedic.textContent = s.dedicatoria || 'Tu dedicatoria aparecerá aquí ♡';
+
+      $('#contador-nombre').textContent = String(inNombre.value.length);
+      $('#contador-dedicatoria').textContent = String(inDedic.value.length);
+
+      pvMensaje.textContent = construirMensaje(s);
+      errorBox.classList.add('hidden');
+    }
+
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const s = leerEstado();
+      const faltantes = [];
+      if (s.producto !== 'flores' && !s.nombre) faltantes.push('el nombre de tu mascota');
+      if (s.producto !== 'mascota' && s.arreglo.id === 'otro' && !s.otro) faltantes.push('tu idea de arreglo');
+      if (s.producto !== 'flores' && calcular(s).frase && !s.fraseTexto) faltantes.push('la frase que quieres');
+      if (faltantes.length) {
+        errorBox.textContent = 'Nos falta ' + faltantes.join(' y ') + ' para armar tu pedido.';
+        errorBox.classList.remove('hidden');
+        (s.producto !== 'flores' && !s.nombre ? inNombre : (s.producto !== 'mascota' && s.arreglo.id === 'otro' && !s.otro) ? inOtro : inFraseTxt).focus();
+        return;
+      }
+      const numero = WHATSAPP_NUMBER.replace(/\D/g, '');
+      const url = 'https://wa.me/' + numero + '?text=' + encodeURIComponent(construirMensaje(s));
+      const w = window.open(url, '_blank', 'noopener,noreferrer');
+      if (w) w.opener = null;
+    });
+
+    document.getElementById('grid-catalogo').addEventListener('click', (e) => {
+      const btn = e.target.closest('.btn-cotizar');
+      if (!btn) return;
+      const producto = pick(ALLOWED.producto, btn.dataset.producto, 'mascota');
+      setRadio('producto', producto);
+      if (producto === 'flores') {
+        inFlor.value = FLOR_POR_ID[btn.dataset.flor] ? btn.dataset.flor : FLOR_POR_DEFINIR.id;
+      } else {
+        inModelo.value = PRODUCTO_POR_ID[btn.dataset.modelo] ? btn.dataset.modelo : POR_DEFINIR.id;
+        inFrase.checked = false; inPlanta.checked = false;
+        if (btn.dataset.flor) inFlor.value = FLOR_POR_ID[btn.dataset.flor] ? btn.dataset.flor : FLOR_POR_DEFINIR.id;
+      }
+      render();
+      irA('configurador');
+      (producto === 'flores' ? inColores : inNombre).focus({ preventScroll: true });
+    });
+    inFlor.value = 'ramo-tortola';
+
+    render();
+  })();
+  </script>
+
+
+</body></html>
